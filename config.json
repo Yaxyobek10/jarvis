@@ -1,0 +1,49 @@
+﻿{
+    "assistant_name":  "Jarvis",
+    "user_name":  "Yaxyobek",
+    "wake_words":  [
+                       "jarvis",
+                       "javis",
+                       "jervis",
+                       "travis",
+                       "service",
+                       "java is",
+                       "devices",
+                       "jorvis",
+                       "charvis"
+                   ],
+    "listen_languages":  [
+                             "uz-UZ",
+                             "en-US",
+                             "ru-RU"
+                         ],
+    "openai_model":  "gpt-4o-mini",
+    "direct_commands_without_wake_word":  true,
+    "voice_rate":  170,
+    "voice_volume":  1.0,
+    "browser":  "default",
+    "music_site":  "youtube",
+    "max_conversation_messages":  12,
+    "apps":  {
+                 "telegram":  "",
+                 "chrome":  "",
+                 "vscode":  ""
+             },
+    "speech_optimizer_enabled":  true,
+    "listen_timeout":  5,
+    "phrase_time_limit":  6,
+    "recognition_timeout":  8,
+    "ambient_noise_duration":  0.2,
+    "text_fallback_enabled":  true,
+    "voice_name":  "",
+    "tts_provider":  "elevenlabs",
+    "elevenlabs_voice_id":  "cjVigY5qzO86Huf0OWal",
+    "elevenlabs_model_id":  "eleven_multilingual_v2",
+    "elevenlabs_output_format":  "mp3_44100_128",
+    "tts_cache_dir":  "data/tts_cache",
+    "elevenlabs_playback_mode":  "pygame",
+    "input_mode":  "voice",
+    "microphone_device_index":  null,
+    "capture_timeout":  10,
+    "allow_tts_fallback":  false
+}
